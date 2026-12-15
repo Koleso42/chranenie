@@ -1,10 +1,10 @@
 {
   "source": "https://koleso-tire-storage-regions.stonyrose8.chatgpt.site",
-  "sourceSnapshotSha256": "a42f143be6ad7e6825706c66bc6bee0fbef9093b7bf14e70debdfb79d2d3bc55",
+  "sourceSnapshotSha256": "72b2f8a3485cc32016f82f4b12d4a13e8573044d831b8a8382fd34d59da1a2fe",
   "dataRefresh": {
-    "date": "2026-12-14",
-    "dateLabel": "14 декабря 2026",
-    "summary": "Частичная перепроверка 14.12.2026. Даты изменены только у подтверждённых сведений; неподтверждённые цены и условия сохранены с прежними датами. Расчёты выполнены только из проверенных ставок с сохранением точных сроков и допущений.",
+    "date": "2026-12-15",
+    "dateLabel": "15 декабря 2026",
+    "summary": "Частичная перепроверка 15.12.2026. Даты изменены только у подтверждённых сведений; неподтверждённые цены и условия сохранены с прежними датами. Расчёты выполнены только из проверенных ставок с сохранением точных сроков и допущений.",
     "competitorList": {
       "rows": 72,
       "cities": 21,
@@ -35,5 +35,5 @@
       "tyHistoricalPreserved": true
     }
   },
-  "snapshotFileSha256": "a42f143be6ad7e6825706c66bc6bee0fbef9093b7bf14e70debdfb79d2d3bc55"
+  "snapshotFileSha256": "72b2f8a3485cc32016f82f4b12d4a13e8573044d831b8a8382fd34d59da1a2fe"
 }
