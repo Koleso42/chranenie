@@ -1,10 +1,10 @@
 {
   "source": "https://koleso-tire-storage-regions.stonyrose8.chatgpt.site",
-  "sourceSnapshotSha256": "6a20c1b86acfd1a4e469feabfedce202853236f51f2c655b6c74498fc1d5b4d0",
+  "sourceSnapshotSha256": "d08c9d71b8eebfaa9728a592ba738093d9faf331ce85c72f6b76c0a7f40ce243",
   "dataRefresh": {
-    "date": "2026-12-28",
-    "dateLabel": "28 декабря 2026",
-    "summary": "Частичная перепроверка 28.12.2026. Даты изменены только у подтверждённых сведений; неподтверждённые цены и условия сохранены с прежними датами. Расчёты обновлены только из проверенных ставок.",
+    "date": "2026-12-30",
+    "dateLabel": "30 декабря 2026",
+    "summary": "Частичная перепроверка 30.12.2026. Свежая дата присвоена только подтверждённым тарифам и условиям. Недоступные или неполные источники сохранены с прежними ценами и датами; расчёты обновлены только из проверенных ставок.",
     "competitorList": {
       "rows": 72,
       "cities": 21,
@@ -33,7 +33,31 @@
       },
       "priceChanges": [],
       "tyHistoricalPreserved": true
+    },
+    "verificationRun30": {
+      "checkedAt": "2026-12-30T05:08:37.530950+00:00",
+      "sourceCount": 582,
+      "httpStatuses": {
+        "200": 300,
+        "error": 5,
+        "503": 208,
+        "401": 2,
+        "403": 51,
+        "500": 14,
+        "429": 1,
+        "404": 1
+      },
+      "confirmedRowsByQuery": {
+        "tariffs": 977,
+        "conditions": 4,
+        "additional_offers": 44,
+        "spb_competition": 24,
+        "daily_calculations": 34,
+        "promotions": 13,
+        "spb_promotions": 3
+      },
+      "note": "Количество строк не равно числу уникальных предложений. Исторический кандидат v94 не восстановлен; основа — публичный снимок v93."
     }
   },
-  "snapshotFileSha256": "6a20c1b86acfd1a4e469feabfedce202853236f51f2c655b6c74498fc1d5b4d0"
+  "snapshotFileSha256": "d08c9d71b8eebfaa9728a592ba738093d9faf331ce85c72f6b76c0a7f40ce243"
 }
