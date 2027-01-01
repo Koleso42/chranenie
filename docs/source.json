@@ -1,10 +1,10 @@
 {
   "source": "https://koleso-tire-storage-regions.stonyrose8.chatgpt.site",
-  "sourceSnapshotSha256": "6a468cfde053564d05ce4e1bf4156b6327bba611c13b0ed32e72da07d6fb9adb",
+  "sourceSnapshotSha256": "87abd957867eb447e9e163367dd9918a27be907c3760a83f36c6afe7daff89d3",
   "dataRefresh": {
-    "date": "2026-12-31",
-    "dateLabel": "31 декабря 2026",
-    "summary": "Частичная перепроверка 31.12.2026: новые даты только у подтверждённых строк; остальные цены и даты сохранены.",
+    "date": "2027-01-01",
+    "dateLabel": "1 января 2027",
+    "summary": "Частичная перепроверка 01.01.2027: подтверждены параметры отдельных тарифов, условий и акций; неподтверждённые цены сохраняют прежние даты.",
     "competitorList": {
       "rows": 72,
       "cities": 21,
@@ -79,7 +79,62 @@
         "daily_calculations": 34
       },
       "note": "Количество строк не равно числу уникальных предложений. Полная параметрическая проверка всех доступных страниц не выполнена; неподтверждённые строки сохраняют прежние даты."
+    },
+    "verificationRun0101": {
+      "checkedAt": "2027-01-01T05:15:51.789740+00:00",
+      "sourceCount": 666,
+      "httpStatuses": {
+        "200": 370,
+        "401": 2,
+        "503": 206,
+        "error": 10,
+        "403": 56,
+        "404": 20,
+        "429": 2
+      },
+      "confirmedRowsByQuery": {
+        "tariffs": 1405,
+        "daily_calculations": 34,
+        "additional_offers": 44,
+        "spb_competition": 44,
+        "promotions": 13,
+        "spb_promotions": 3,
+        "conditions": 4
+      },
+      "browserMosautoStores": [
+        "1",
+        "3",
+        "5",
+        "6",
+        "13",
+        "14",
+        "27",
+        "28",
+        "42",
+        "7",
+        "19",
+        "23",
+        "26",
+        "30",
+        "31",
+        "33",
+        "34",
+        "36",
+        "46",
+        "38",
+        "47"
+      ],
+      "note": "Количество строк не равно числу уникальных предложений. Прежние даты неподтверждённых параметров сохранены. Новые сети и точки не добавлялись.",
+      "priceChanges": [],
+      "mismatches": [],
+      "browserChecks": {
+        "koleso.ru": "HTTP 403: website owner restricted access from current network; no CAPTCHA",
+        "ty.ru": "HTTP 403 nginx; no CAPTCHA",
+        "kolesa-darom.ru": "ERR_HTTP2_PROTOCOL_ERROR",
+        "shinservice.ru": "Калькулятор показал R16, 4 шины без дисков, 02.01.2027–02.07.2027, 6000 ₽. Это другой интервал, чем в сохранённых строках; старые ставки не передатированы. Сохранённый адрес API storage-service-price.json вернул 404."
+      },
+      "alternativeSources": "Официальная индексированная выдача проверена. Общие страницы услуг и компании не подтвердили точные тарифы TY/Колёс Даром или закрытых региональных точек; они не подставлены вместо прайсов."
     }
   },
-  "snapshotFileSha256": "6a468cfde053564d05ce4e1bf4156b6327bba611c13b0ed32e72da07d6fb9adb"
+  "snapshotFileSha256": "87abd957867eb447e9e163367dd9918a27be907c3760a83f36c6afe7daff89d3"
 }
